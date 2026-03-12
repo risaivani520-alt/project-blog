@@ -1,0 +1,142 @@
+#left{
+    border: 1px solid transparent;
+    padding: 5px 10px;
+    text-align: center;
+    height: 500px;
+    background-color: orangered;
+    color: white;
+    
+}
+
+#right{
+    border: 1px solid transparent;
+    padding: 5px 10px;
+    color: rgb(5, 78, 173);
+    
+}
+.text-danger{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0px 0px;
+    margin: 0px 0px;
+}
+span{
+    border: 1px inset white;
+    width: 100px;
+    height: 30px;
+    background-color: white;
+    color: orangered;
+    box-shadow: 2px 2px 3px rgb(151, 45, 7),-2px -2px rgb(151, 45, 7);
+    padding: 5px;
+    border-radius: 15px;
+}
+p{
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0px 50px;
+}
+h4{
+    margin-top: 100px;
+}
+h3{
+    border-top: 1px double rgb(23, 56, 99);
+    border-left: 1px solid rgb(23, 56, 99) ;
+    border-right: 1px solid rgb(23, 56, 99);
+    border-top-left-radius: 200px;
+    border-top-right-radius: 200px;
+    padding: 5px;
+    width: 300px;
+    margin: 2px auto;
+    background-color:  rgb(23, 56, 99);
+    color: white;
+}
+.btn{
+    border: 1px solid rgb(151, 45, 7);
+    background-color: white;
+    color: rgb(151, 45, 7);
+    box-shadow: 2px 2px 3px rgb(151, 45, 7),-2px -2px 3px rgb(151, 45, 7);
+    font-weight: bold;
+    padding-top: 10px;
+}
+
+.col-lg-5{
+    border: 1px solid rgb(5, 78, 173);
+    margin: 5px auto;
+    padding: 25px 150px;
+    border-radius: 100px;
+    box-shadow: 3px 3px 4px rgb(23, 56, 99),-3px -3px 4px rgb(23, 56, 99);
+}
+.field{
+   margin: 25px 0px;
+   width: 280px;
+   border-bottom: 1px solid rgb(5, 78, 173) ;
+}
+.cont{
+    width: 280px;
+    border: 1px solid rgb(5, 78, 173) ;
+    border-radius: 5px;
+    margin: 25px 0px;
+    padding: 5px 38px;
+    color:black;
+}
+.bi.bi-google{
+    color: green;
+     margin-left: 2px;
+}
+.bi.bi-facebook{
+    color: blue;
+    margin-left: 2px;
+}
+.cont:hover{
+    background-color:rgb(5, 78, 173) ;
+    color: white;
+}
+input{
+    width: 250px;
+    background-color:none;
+    border: none;
+    outline: none;
+    
+}
+
+button{
+    background-color: rgb(5, 78, 173);
+    color: white;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    padding: 5px 10px;
+
+}
+
+@media screen and (max-width:1000px) {
+   .col-lg-5{
+    padding: 25px 100px;
+   }
+   .cont{
+    padding:5px 30px;
+   }
+}
+@media screen and (max-width:700px) {
+   .col-lg-5{
+    padding: 25px 80px;
+   }
+    .cont{
+    padding:5px 25px;
+   }
+}
+@media screen and (max-width:500px) {
+   .col-lg-5{
+    padding: 25px 60px;
+   }
+    .cont{
+    padding:5px 20px;
+   }
+}
+@media screen and (max-width:400px) {
+   .col-lg-5{
+    padding: 25px 40px;
+   }
+    .cont{
+    padding:5px 18px;
+   }
+}
